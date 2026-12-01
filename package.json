@@ -1,0 +1,12 @@
+{
+  "name": "translate-server",
+  "type": "module",
+  "scripts": {
+    "start": "node translate-server.mjs"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "google-translate-api-x": "^10.7.1"
+  }
+}
